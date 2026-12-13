@@ -1,0 +1,6 @@
+{
+  "name": "VeRo-store",
+  "description": "متجر VeRo-store للأزياء العصرية — تصفح القطع على المانيكان واطلب مباشرة عبر واتساب.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
